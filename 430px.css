@@ -1,142 +1,153 @@
 
-@media (max-width: 440px) {
-  /* ---------- NAV ---------- */
+@media screen and (max-width: 430px) {
+
+  /* ---------- General ---------- */
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    width: 100%;
+    overflow-x: hidden;
+  }
+
+  main {
+    width: 100%;
+  }
+
+  /* ---------- Navigation ---------- */
+
   nav {
-    min-height: 60px;
-    padding: 0 16px;
+    height: 65px;
+    width: 100%;
+    padding: 0 10px;
   }
 
   nav .left {
-    width: 70%;
+    width: 60%;
   }
 
   nav .left h1 {
-    font-size: 1.3rem;
-  }
-
-  nav img {
-    height: 46px;
-    width: 46px;
-  }
-
-  nav .right {
-    width: 30%;
-  }
-
-  /* Hamburger / close icons sit in the same spot; script toggles which shows */
-  nav .right #show,
-  nav .right #hide {
-    position: absolute;
-    right: 18px;
-    top: 50%;
-    transform: translateY(-50%);
     font-size: 22px;
   }
 
-  /* Dropdown menu (visibility is toggled by your show()/shed() functions) */
+  nav img {
+    height: 48px;
+    width: 48px;
+  }
+
+  nav .right {
+    width: auto;
+    gap: 20px;
+    align-items: center;
+  }
+
   nav .right #ual {
     position: absolute;
-    top: 100%;
-    left: 0;
+    top: 65px;
+    right: 0;
     width: 100%;
     background-color: #0b0b0e;
-    padding: 20px 0;
-    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    visibility: hidden;
+    z-index: 10;
   }
 
   nav .right ul {
     flex-direction: column;
     align-items: center;
-    gap: 22px;
-    font-size: 1.1rem;
+    gap: 20px;
+    padding: 20px;
   }
 
-  /* ---------- COVER / CHARACTERS ---------- */
+  nav .right ul li {
+    font-size: 18px;
+  }
+
+  .right i {
+    font-size: 22px;
+  }
+
+  .right i:last-child {
+    right: 0;
+  }
+
+  /* ---------- Hero Section ---------- */
+
   main .cover {
     height: auto;
-    min-height: 100vh;
+    min-height: auto;
     background-size: cover;
     background-position: center;
-    padding-bottom: 24px;
   }
 
   main .top_main {
-    height: auto;
-    padding: 32px 16px 16px;
+    height: 30vh;
+    min-height: 200px;
+    padding: 15px;
   }
 
-  main .top_main .toptext h3 {
-    font-size: 1.6rem;
-    margin-bottom: 14px;
+  .top_main .toptext h3 {
+    font-size: 1.8rem;
   }
 
-  main .top_main .toptext p:nth-child(2) {
+  .top_main .toptext p:nth-child(2) {
     font-size: 1rem;
+    margin-bottom: 8px;
   }
 
-  main .top_main .toptext p:nth-child(3) {
-    font-size: 0.9rem;
+  .top_main .toptext p:nth-child(3) {
+    font-size: 0.85rem;
   }
+
+  /* Character Grid */
 
   main .images {
     height: auto;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 16px 8px;
-    padding: 10px 14px;
-    align-items: start;
+    min-height: auto;
+    padding: 10px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px 5px;
+    align-items: end;
   }
 
   main .images .char {
-    height: auto;
+    height: 190px;
+    width: 100%;
   }
 
   main .images .char p {
-    font-size: 13px;
+    font-size: 15px;
   }
 
   main .images .char img {
-    height: auto;
+    height: 165px;
     width: 100%;
     object-fit: contain;
   }
 
-  /* ---------- QUESTION SET 1 ---------- */
+  /* ---------- Question Set 1 ---------- */
+
   main .question_set1 {
     height: auto;
-    justify-content: flex-start;
-    gap: 40px;
-    padding: 28px 16px;
+    padding: 30px 15px;
+    gap: 30px;
   }
 
-  main .question_set1 .question_set1_top {
+  .question_set1 .question_set1_top {
     height: auto;
     flex-direction: column;
-    gap: 24px;
+    gap: 20px;
   }
 
-  main .question_set1 .question_set1_top .left:first-child {
+  .question_set1_top .left:first-child {
     height: auto;
     width: 100%;
-  }
-
-  main .question_set1 .question_set1_top .right:last-child {
-    height: 260px;
-    width: 100%;
-    background-size: cover;
-    background-position: center;
-    border-radius: 24px;
   }
 
   .question_set1 h3 {
-    font-size: 1.4em;
-    margin: 0 0 14px 0;
-    padding-left: 12px;
-  }
-
-  .question_set1 h3:before {
-    right: 0;
-    margin-right: 8px;
-    height: 28px;
+    font-size: 1.5rem;
+    margin: 15px 0;
   }
 
   .question_set1 p {
@@ -144,62 +155,283 @@
     line-height: 1.6;
   }
 
+  .question_set1_top .right:last-child {
+    height: 250px;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px;
+  }
+
   main .question_set1 .question_set1_bottom {
     height: auto;
     flex-direction: column;
     align-items: center;
-    gap: 24px;
+    gap: 20px;
   }
 
-  main .question_set1 .question_set1_bottom .left:first-child {
-    height: 220px;
-    width: 220px;
+  .question_set1_bottom .left:first-child {
+    height: 200px;
+    width: 200px;
   }
 
-  main .question_set1 .question_set1_bottom .left:first-child img {
-    height: 214px;
-    width: 214px;
+  .question_set1_bottom .left:first-child img {
+    height: 195px;
+    width: 195px;
   }
 
-  main .question_set1 .question_set1_bottom .left:first-child img:hover {
-    height: 220px;
-    width: 220px;
-  }
-
-  main .question_set1 .question_set1_bottom .right:last-child {
+  .question_set1_bottom .right:last-child {
     height: auto;
     width: 100%;
   }
 
-  /* ---------- QUESTION SET 2 (slider) ---------- */
+  /* ---------- Question Set 2 ---------- */
+
+  .question_set_2 {
+    height: 75vh;
+    min-height: 450px;
+    position: relative;
+  }
+
+  .question_set_2 .img {
+    position: absolute;
+    inset: 0;
+    height: 100%;
+    width: 100%;
+  }
+
+  .slideImage {
+    height: 100%;
+    width: 100%;
+  }
+
   .slideImage img {
+    height: 75vh;
+    min-height: 450px;
+    width: 100%;
     object-fit: cover;
   }
 
   .question_set_2 .cont {
     height: auto;
+    min-height: 60%;
+    width: 100%;
+    padding: 15px;
+    z-index: 1;
   }
 
   .question_set_2 .cont .text {
     height: auto;
-    width: 90%;
-    padding: 20px 14px;
-    gap: 10px;
+    min-height: 250px;
+    width: 100%;
+    padding: 20px 10px;
+    gap: 15px;
   }
 
   .question_set_2 .cont h4 {
-    font-size: 0.95rem;
+    font-size: 1.3rem;
     text-align: center;
   }
 
   .question_set_2 .cont h4:nth-child(2) {
-    font-size: 1.25rem;
+    font-size: 1.4rem;
   }
 
   .question_set_2 .cont p {
     height: auto;
-    width: 100%;
+    width: 95%;
     font-size: 13px;
     line-height: 1.5;
   }
+
+  /* ---------- Question Set 3 ---------- */
+
+  .question_set_3 {
+    height: auto;
+    min-height: auto;
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .question_set_3 .left:first-child {
+    height: auto;
+    width: 100%;
+  }
+
+  .question_set_3 .left .contant {
+    height: auto;
+    min-height: auto;
+    padding: 20px 10px;
+  }
+
+  .question_set_3 .left .contant h5 {
+    width: 95%;
+    font-size: 1.3rem;
+    margin: 0 0 15px 3vw;
+  }
+
+  .question_set_3 .left .contant p {
+    width: 90%;
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0 0 10px 3vw;
+  }
+
+  .question_set_3 .Right {
+    height: 300px;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+  }
+
+  /* ---------- Question Set 4 ---------- */
+
+  .question_set_4 {
+    height: auto;
+    min-height: auto;
+    width: 100%;
+    padding: 25px 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .question_set_4 .main_img {
+    position: relative;
+    top: auto;
+    left: auto;
+    height: 280px;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    border-radius: 12px;
+  }
+
+  .question_set_4 .four_q {
+    position: relative;
+    top: auto;
+    right: auto;
+    margin: 0;
+    height: auto;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .question_set_4 .four_q .four_c {
+    height: auto;
+    min-height: auto;
+    width: 100%;
+    padding: 15px;
+  }
+
+  .question_set_4 .four_q .four_c h5 {
+    font-size: 1.3rem;
+    margin: 0 0 15px 2vw;
+  }
+
+  .question_set_4 .four_q .four_c p {
+    font-size: 14px;
+    line-height: 1.6;
+    width: 95%;
+    margin: 0 0 10px 2vw;
+  }
+
+  /* ---------- Question Set 5 ---------- */
+
+  .question_set_5 {
+    height: auto;
+    min-height: auto;
+    width: 100%;
+    padding: 25px 15px;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .question_set_5 .cont {
+    height: auto;
+    min-height: auto;
+    width: 100%;
+    padding: 15px 10px;
+  }
+
+  .question_set_5 .cont .ques {
+    height: auto;
+    min-height: auto;
+    padding-bottom: 20px;
+  }
+
+  .question_set_5 .cont .ques h5 {
+    font-size: 1.3rem;
+    margin: 0 0 15px 3vw;
+  }
+
+  .question_set_5 .cont p {
+    font-size: 14px;
+    line-height: 1.6;
+    width: 95%;
+    margin: 0 0 15px 3vw;
+  }
+
+  .question_set_5 img {
+    height: 300px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+
+  /* ---------- Last Question Set ---------- */
+
+  .last_question_set {
+    height: auto;
+    min-height: 850px;
+    width: 100%;
+  }
+
+  .last_question_set video {
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+  }
+
+  .last_question_set .fincont {
+    height: auto;
+    min-height: auto;
+    width: 92%;
+    left: 4%;
+    bottom: 20px;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .last_question_set .fincont .cont {
+    height: auto;
+    width: 100%;
+    padding: 15px 10px;
+    background-color: rgba(0, 0, 0, 0.5);
+  }
+
+  .last_question_set .fincont .cont h5 {
+    font-size: 1.4rem;
+    margin: 0 0 15px 3vw;
+  }
+
+  .last_question_set .fincont .cont p {
+    font-size: 13px;
+    line-height: 1.6;
+    width: 95%;
+    margin: 0 0 10px 3vw;
+  }
+
+  /* ---------- Footer ---------- */
+
+  .footer-bottom {
+    height: auto;
+    min-height: 50px;
+    padding: 15px 5px;
+    font-size: 12px;
+  }
+
 }
