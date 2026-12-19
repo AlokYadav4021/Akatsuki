@@ -3,7 +3,7 @@ let mail = document.getElementById("email");
 let password = document.getElementById("password");
 let confpassword = document.getElementById("confirmPassword");
 let termss = document.getElementById("terms");
- let uuname = /^[a-zA-Z]+$/;
+ let uuname = /^[a-zA-Z ]+$/;
  let pass = /^(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9])(?=.*[@#$%^&*!_]).{8,}$/;
 
  function uname() {
@@ -109,6 +109,7 @@ let termss = document.getElementById("terms");
 
    localStorage.setItem("user", JSON.stringify(record));
    alert("User Registered");
+   window.location.href = "login.html";
  }
  }
 

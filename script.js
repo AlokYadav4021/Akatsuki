@@ -55,3 +55,13 @@ setInterval(function () {
   plusSlides(1);
 }, 4000);
 
+
+
+
+// Log out Button
+
+
+
+function lg(){
+   window.location.href = "signin.html";
+}
